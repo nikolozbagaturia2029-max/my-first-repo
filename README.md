@@ -1,5 +1,5 @@
 # my-first-repo 
-Question 1 : My Favorite Hobby is Basketball Or Pool
+Question 1 : My Favorite Hobby is **Basketball** Or **Pool**
 
 Question 2 : I got interested by seeing others and play and started playing
 
